@@ -1340,6 +1340,7 @@ Awesome Mac
 * [Kaset](https://github.com/sozercan/kaset) - ライブラリ、歌詞、ポッドキャストに対応したオープンソースのYouTube Musicクライアント。 [![][OSS]](https://github.com/sozercan/kaset) ![][FREE]
 * [YouTube Music](https://github.com/th-ch/youtube-music) - プラグイン拡張に対応したYouTube Musicデスクトッププレーヤー。 [![][OSS]](https://github.com/th-ch/youtube-music/) ![][FREE]
 * [YouTube Music Desktop](https://ytmdesktop.app/) - YouTube Music用の無料クロスプラットフォームデスクトッププレイヤー。 [![][OSS]](https://github.com/ytmdesktop/ytmdesktop) ![][FREE]
+* [YapCam](https://yapcam.cc/ja) - 33言語のオンデバイス音声追従テレプロンプター＆カメラアプリ（Apple Silicon Mac対応、Zoom・Meet・Loom・OBS上にフローティング表示、Setappでも提供）。 ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/id6809358324)
 * [YPlayer](https://www.engineerdraft.com/en/yplayer/) - ライブキャプション、オーディオ/ビデオ文字起こし、字幕翻訳のための多機能アプリ。
 * [Musicer](https://apps.apple.com/app/musicer/6745227444?platform=mac) - レトロなローカル音楽プレイヤー。複数フォーマットとAI操作に対応。
 * [Fmusic](https://github.com/wandercn/fmusic) - SwiftUIで作られたオープンソースの音楽プレイヤー。[![][OSS]](https://github.com/wandercn/fmusic)

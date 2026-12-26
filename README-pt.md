@@ -1231,6 +1231,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Kaset](https://github.com/sozercan/kaset) - Cliente de código aberto do YouTube Music com biblioteca, letras, podcasts e controles de reprodução. [![][OSS]](https://github.com/sozercan/kaset) ![][FREE]
 * [YouTube Music](https://github.com/th-ch/youtube-music) - Player de desktop para o YouTube Music com suporte a plugins. [![][OSS]](https://github.com/th-ch/youtube-music/) ![][FREE]
 * [YouTube Music Desktop](https://ytmdesktop.app/) - Player de desktop gratuito e multiplataforma para o YouTube Music. [![][OSS]](https://github.com/ytmdesktop/ytmdesktop) ![][FREE]
+* [YapCam](https://yapcam.cc/pt) - Teleprompter com acompanhamento de voz no dispositivo e câmera para Macs Apple Silicon (33 idiomas, janela flutuante sobre Zoom, Meet, Loom e OBS; também no Setapp). ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/id6809358324)
 * [YPlayer](https://www.engineerdraft.com/en/yplayer/) - Um app multifuncional para legendas ao vivo, transcrição de áudio/vídeo e tradução de legendas.
 * [Musicer](https://apps.apple.com/app/musicer/6745227444?platform=mac) - Um player de música local retrô que oferece suporte a vários formatos e controle por IA.
 * [Fmusic](https://github.com/wandercn/fmusic) - O fmusic é um player de música de código aberto feito em SwiftUI.[![][OSS]](https://github.com/wandercn/fmusic)
